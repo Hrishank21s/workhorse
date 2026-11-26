@@ -1,0 +1,8 @@
+{
+  "name": "workhorse",
+  "description": "The workhorse skill for Claude Code.",
+  "owner": { "name": "Hrishank21s" },
+  "plugins": [
+    { "name": "workhorse", "source": "./", "description": "Claude thinks and reviews; free external CLI agents do the implementation." }
+  ]
+}

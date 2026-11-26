@@ -1,0 +1,8 @@
+{
+  "name": "workhorse",
+  "version": "1.0.0",
+  "description": "Claude thinks and reviews; free external CLI agents do the implementation.",
+  "author": { "name": "Hrishank21s", "url": "https://github.com/Hrishank21s" },
+  "repository": "https://github.com/Hrishank21s/workhorse",
+  "license": "MIT"
+}
